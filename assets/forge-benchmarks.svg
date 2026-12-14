@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="358" viewBox="0 0 960 358" role="img" aria-labelledby="t d">
+<title id="t">Qwen4-35B-A3B decoding speed on an RTX 4050 laptop</title>
+<desc id="d">Structured and conversational decoding in tokens per second at two context settings. All bars use the same linear scale.</desc>
+<defs>
+<linearGradient id="blue"><stop stop-color="#067cfa"/><stop offset="1" stop-color="#00dcff"/></linearGradient>
+<linearGradient id="bg" x2="1" y2=".6"><stop stop-color="#0d1117"/><stop offset="1" stop-color="#092849"/></linearGradient>
+</defs>
+<rect width="960" height="358" rx="18" fill="url(#bg)"/>
+<g fill="none" stroke="url(#blue)"><path opacity="0.16" d="M480 -60 C650 -100 737 180 970 24"/>
+<path opacity="0.185" d="M480 -54 C650 -90 737 173 970 28"/>
+<path opacity="0.21000000000000002" d="M480 -48 C650 -80 737 166 970 32"/>
+<path opacity="0.23500000000000001" d="M480 -42 C650 -70 737 159 970 36"/>
+<path opacity="0.26" d="M480 -36 C650 -60 737 152 970 40"/>
+<path opacity="0.28500000000000003" d="M480 -30 C650 -50 737 145 970 44"/>
+<path opacity="0.31000000000000005" d="M480 -24 C650 -40 737 138 970 48"/>
+<path opacity="0.335" d="M480 -18 C650 -30 737 131 970 52"/>
+<path opacity="0.36" d="M480 -12 C650 -20 737 124 970 56"/>
+<path opacity="0.385" d="M480 -6 C650 -10 737 117 970 60"/>
+<path opacity="0.41000000000000003" d="M480 0 C650 0 737 110 970 64"/>
+<path opacity="0.43500000000000005" d="M480 6 C650 10 737 103 970 68"/>
+<path opacity="0.4600000000000001" d="M480 12 C650 20 737 96 970 72"/>
+<path opacity="0.485" d="M480 18 C650 30 737 89 970 76"/>
+<path opacity="0.51" d="M480 24 C650 40 737 82 970 80"/>
+<path opacity="0.535" d="M480 30 C650 50 737 75 970 84"/></g>
+<g font-family="DejaVu Sans, sans-serif" fill="#f2f8ff">
+<text x="32" y="43" font-size="24" font-weight="bold">Qwen4-35B-A3B</text>
+<text x="32" y="76" font-size="19" fill="#bbd7ec">RTX 4050 Laptop  ·  6 GB VRAM  ·  16 GB RAM</text>
+<path d="M32 99H928" stroke="#294564"/>
+<g font-family="DejaVu Sans Mono, monospace" font-size="16" fill="#9cc7e6">
+<text x="32" y="129">CONTEXT</text><text x="152" y="129">WORKLOAD</text><text x="928" y="129" text-anchor="end">DECODE · TOK/S</text></g>
+<g transform="translate(0 164)" font-size="20">
+<text x="32" y="28" fill="#70ddff" font-weight="bold">16K</text>
+<text x="152" y="7">Structured</text>
+<rect x="315" y="-9" width="490" height="18" rx="5" fill="#193956"/>
+<rect x="315" y="-9" width="473.30" height="18" rx="5" fill="url(#blue)"/>
+<text x="928" y="8" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-weight="bold" font-size="23" fill="#43ddff">106.36</text></g>
+<g transform="translate(0 207)" font-size="20">
+
+<text x="152" y="7">Conversation</text>
+<rect x="315" y="-9" width="490" height="18" rx="5" fill="#193956"/>
+<rect x="315" y="-9" width="209.82" height="18" rx="5" fill="#9f9bff"/>
+<text x="928" y="8" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-weight="bold" font-size="23" fill="#c6c4ff">47.15</text></g>
+<g transform="translate(0 264)" font-size="20">
+<text x="32" y="28" fill="#70ddff" font-weight="bold">64K</text>
+<text x="152" y="7">Structured</text>
+<rect x="315" y="-9" width="490" height="18" rx="5" fill="#193956"/>
+<rect x="315" y="-9" width="156.20" height="18" rx="5" fill="url(#blue)"/>
+<text x="928" y="8" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-weight="bold" font-size="23" fill="#43ddff">35.1</text></g>
+<g transform="translate(0 307)" font-size="20">
+
+<text x="152" y="7">Conversation</text>
+<rect x="315" y="-9" width="490" height="18" rx="5" fill="#193956"/>
+<rect x="315" y="-9" width="142.84" height="18" rx="5" fill="#9f9bff"/>
+<text x="928" y="8" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-weight="bold" font-size="23" fill="#c6c4ff">32.1</text></g>
+<path d="M32 236H928" stroke="#294564"/>
+</g></svg>
