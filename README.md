@@ -5,7 +5,6 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00C2FF&center=true&vCenter=true&random=false&width=600&lines=Full-stack+developer+at+Inventra;TypeScript+%2F+React+%2F+Node.js;C%2B%2B+%2F+CUDA+%2F+Local+inference;Always+learning%2C+always+shipping+%E2%9A%A1" alt="Full-stack developer at Inventra · Developer tools and local inference" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-006B94?style=for-the-badge&labelColor=0D1117&logo=astro&logoColor=white)](https://nethangabrielb.dev/)
-[![Résumé](https://img.shields.io/badge/R%C3%A9sum%C3%A9-0D1117?style=for-the-badge&logo=readme&logoColor=00C2FF)](https://nethangabrielb.dev/bagasbas-resume.pdf)
 [![Profile Views](https://komarev.com/ghpvc/?username=nethangabrielb&style=for-the-badge&color=0A84FF&labelColor=0D1117&label=PROFILE+VIEWS)](https://github.com/nethangabrielb)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117)](https://www.linkedin.com/in/nethangabrielb)
 
