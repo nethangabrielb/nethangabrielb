@@ -20,7 +20,7 @@ I'm **Nethan** 🇵🇭. I build education software at **Inventra Inc.**, from R
 Two questions turned into my latest side projects. *What else could this diff break?* And *can my laptop run a 35B model?*
 
 ```yaml
-location:   Cagayan de Oro, Philippines
+location:   Philippines
 work:       Junior Web Developer @ Inventra Inc.
 previous:   Freelance Web Developer · Full-Stack Intern @ Syntactics Inc.
 education:  BS Computer Science · USTP-CDO · Cum Laude
