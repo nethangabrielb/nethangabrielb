@@ -1,9 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00C2FF&height=120&section=header&text=Nethan%20Gabriel%20B.%20Bagasbas&fontSize=40&fontColor=ffffff&fontAlignY=65&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00C2FF&height=120&section=header&text=Nethan%20Gabriel%20B.%20Bagasbas&fontSize=40&fontColor=ffffff&fontAlignY=65&animation=fadeIn" width="100%" alt="Nethan Gabriel B. Bagasbas" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00C2FF&center=true&vCenter=true&random=false&width=600&lines=Full+Stack+Developer;React+%7C+Next.js+%7C+Node.js+%7C+Express.js;Always+learning%2C+always+shipping+%E2%9A%A1" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00C2FF&center=true&vCenter=true&random=false&width=600&lines=Full-stack+developer+at+Inventra;Building+tools+for+code+review;Running+a+35B+model+on+a+laptop" alt="Full-stack developer at Inventra · Developer tools and local inference" />
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-006B94?style=for-the-badge&labelColor=0D1117&logo=astro&logoColor=white)](https://nethangabrielb.dev/)
 [![Profile Views](https://komarev.com/ghpvc/?username=nethangabrielb&style=for-the-badge&color=0A84FF&labelColor=0D1117&label=PROFILE+VIEWS)](https://github.com/nethangabrielb)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117)](https://www.linkedin.com/in/nethangabrielb)
 
@@ -13,21 +14,52 @@
 
 ## `$ whoami`
 
+I'm Nethan, a full-stack developer in **Cagayan de Oro, Philippines** 🇵🇭. At **Inventra Inc.**, I work on education software, from the screens people use to the services that handle their data and permissions.
+
+Outside work, I build tools I wish I had during code reviews and see how far I can push my laptop's 6 GB GPU.
+
 ```yaml
-name:       Nethan Gabriel B. Bagasbas
-role:       Full Stack Developer
-location:   Philippines 🇵🇭
-status:     Actively learning & building
-focus:
-  - Expanding full-stack development skills
-  - Modern system design & scalable architecture
-  - API Design & Contract-First Development
-interests:
-  - Web Performance & Optimization
-  - Clean, maintainable code
-  - AI integrations
-open_to:    Collaborations, freelance, full-time roles
+education: BS Computer Science, USTP-CDO · Cum Laude
+also_completed: The Odin Project · Full Stack JavaScript
+open_to: [collaborations, freelance work, full-time roles]
 ```
+
+[Portfolio](https://nethangabrielb.dev/) · [Résumé](https://nethangabrielb.dev/bagasbas-resume.pdf) · [Email](mailto:contact@nethangabrielb.dev)
+
+---
+
+## `$ ls ~/projects`
+
+### [DiffRadius](https://github.com/nethangabrielb/diff-radius) · TypeScript
+
+A Git diff shows which files changed. I wanted to see which **unchanged files depend on them**. DiffRadius maps those imports, flags new cycles, and suggests where to start reviewing. Everything runs locally.
+
+Run it inside a JavaScript or TypeScript repository with Node.js 22.12 or newer.
+
+```sh
+npx diff-radius
+```
+
+[See the graph](https://nethangabrielb.github.io/diff-radius/) · [npm](https://www.npmjs.com/package/diff-radius) · [Core API](https://www.npmjs.com/package/@diff-radius/core)
+
+### [Qwen4 AD107 Forge](https://github.com/nethangabrielb/qwen4-ad107-forge) · C++ / CUDA / Python
+
+How fast can a 35B model run on an **RTX 4050 laptop with 6 GB of VRAM and 16 GB of RAM**? I patched [Basalt-Ada](https://github.com/KurrynDev13/Basalt-Ada) and benchmarked Qwen4-35B-A3B with NVMe streaming and speculative decoding.
+
+| Decoding workload | 16K configuration | 64K configuration |
+| --- | ---: | ---: |
+| Conversation | 47.15 tok/s | 32.1 tok/s |
+| Structured output | **106.36 tok/s** | 35.1 tok/s |
+
+[Benchmark setup and results](https://github.com/nethangabrielb/qwen4-ad107-forge#readme) · [Watch the demo](https://github.com/user-attachments/assets/f4f642df-f224-4329-8579-9e9cd1687e36)
+
+### More work
+
+| Project | What it does |
+| --- | --- |
+| [DevLog](https://github.com/nethangabrielb/dev-log) | Tracks coding sessions, recovers interrupted timers, and turns daily activity into Markdown standups. [Case study](https://nethangabrielb.dev/work/devlog/) |
+| [Calibrate AI](https://github.com/nethangabrielb/calibrate-ai) | Compares résumé revisions and ties feedback to the exact version used for each application. [Case study](https://nethangabrielb.dev/work/calibrate-ai/) |
+| [Chirper](https://github.com/nethangabrielb/chirper) | A real-time social app built with Express, Socket.IO, and PostgreSQL. [Case study](https://nethangabrielb.dev/work/chirper/) |
 
 ---
 
@@ -37,55 +69,36 @@ open_to:    Collaborations, freelance, full-time roles
 
 <div align="center">
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwind-css&logoColor=38BDF8)
-
-![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=react-query&logoColor=white)
-![Sanity](https://img.shields.io/badge/Sanity_CMS-F03E2F?style=for-the-badge&logo=sanity&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
 </div>
 
-### ⬡ Backend
+### ⬡ Backend & data
 
 <div align="center">
 
 ![Node.js](https://img.shields.io/badge/Node.js-1A1A1A?style=for-the-badge&logo=node.js&logoColor=6DA55F)
-![Express](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socket.io&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-1A1A1A?style=for-the-badge&logo=mysql&logoColor=4479A1)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![BullMQ](https://img.shields.io/badge/BullMQ-FF6B35?style=for-the-badge&logo=bull&logoColor=white)
-![Passport](https://img.shields.io/badge/Passport-34E27A?style=for-the-badge&logo=passport&logoColor=white)
-![Better Auth](https://img.shields.io/badge/Better_Auth-000000?style=for-the-badge&logo=betterauth&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-C43E00?style=for-the-badge&logo=firebase&logoColor=white)
 
 </div>
 
-### ⬡ DevOps & Deployment
+### ⬡ Systems & tooling
 
 <div align="center">
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-427A06?style=for-the-badge&logo=nvidia&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?style=for-the-badge&logo=webpack&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
-![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 </div>
 
@@ -95,10 +108,7 @@ open_to:    Collaborations, freelance, full-time roles
 
 <div align="center">
 
-<!-- <img height="180em" src="https://github-readme-stats.vercel.app/api?username=nethangabrielb&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C2FF&icon_color=00C2FF&text_color=c9d1d9&ring_color=00C2FF" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nethangabrielb&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C2FF&text_color=c9d1d9" /> -->
-
-<img src="https://streak-stats.demolab.com?user=nethangabrielb&theme=tokyonight-duo&hide_border=true&background=0D1117&stroke=00C2FF&ring=00C2FF&fire=FF6B6B&currStreakLabel=00C2FF&sideLabels=00C2FF&dates=8B949E" />
+<img src="https://streak-stats.demolab.com?user=nethangabrielb&theme=tokyonight-duo&hide_border=true&background=0D1117&stroke=00C2FF&ring=00C2FF&fire=FF6B6B&currStreakLabel=00C2FF&sideLabels=00C2FF&dates=8B949E" alt="GitHub contribution streak for nethangabrielb" />
 
 </div>
 
@@ -113,7 +123,7 @@ open_to:    Collaborations, freelance, full-time roles
 
 <br/>
 
-**Let's build something great together.**
+**Tried DiffRadius on your repo?** I'd love to hear what it missed.
 
 [![LinkedIn](https://img.shields.io/badge/Reach_Out_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nethangabrielb)
 
@@ -122,5 +132,5 @@ open_to:    Collaborations, freelance, full-time roles
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0A3D62,100:00C2FF&height=80&section=footer&reversal=false" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0A3D62,100:00C2FF&height=80&section=footer&reversal=false" width="100%" alt="" />
 </div>
