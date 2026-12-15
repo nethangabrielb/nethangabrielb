@@ -14,7 +14,7 @@
 
 ## `$ whoami`
 
-I'm **Nethan** 🇵🇭. I build education software at **Inventra Inc.**, from React interfaces to backend services and permissions.
+I'm **Nethan** 🇵🇭. I build software and some other random stuffs.
 
 Two questions turned into my latest side projects. *What else could this diff break?* And *can my laptop run a 35B model?*
 
